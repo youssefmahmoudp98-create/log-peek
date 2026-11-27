@@ -1,0 +1,44 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "eventID": "example-0",
+      "eventTime": "2026-01-01T12:00:00Z",
+      "eventName": "CreateUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/demo"
+      }
+    },
+    {
+      "eventVersion": "1.11",
+      "eventID": "example-1",
+      "eventTime": "2026-01-01T12:00:00Z",
+      "eventName": "CreateUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/demo"
+      }
+    },
+    {
+      "eventVersion": "1.11",
+      "eventID": "example-2",
+      "eventTime": "2026-01-01T12:00:00Z",
+      "eventName": "DeleteUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/demo"
+      },
+      "errorCode": "AccessDenied"
+    }
+  ]
+}
